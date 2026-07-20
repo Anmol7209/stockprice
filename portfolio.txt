@@ -1,0 +1,5 @@
+Stock Portfolio
+-----------------
+AAPL : 12 x 180 = 2160
+
+Total Investment = 2160
